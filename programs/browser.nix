@@ -47,6 +47,10 @@
       "ShowHomeButton" = true;
     };
   };
+  programs.brave = {
+    enable = true;
+    package = pkgs.brave-origin;
+  };
   programs.firefox = {
     enable = true;
     policies = {

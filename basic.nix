@@ -19,6 +19,7 @@
     enable = true;
     allowReboot = false;
     dates = "daily";
+    channel = "https://channels.nixos.org/nixos-unstable";
   };
 
   # Set your time zone.
