@@ -19,6 +19,7 @@
     enable = true;
     allowReboot = false;
     dates = "daily";
+    persistent = true;
     channel = "https://channels.nixos.org/nixos-unstable";
   };
 
