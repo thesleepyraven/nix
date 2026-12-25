@@ -9,6 +9,5 @@
       formulahendry.auto-rename-tag
       prettier.prettier-vscode
     ];
-    enterprisePolicies = { };
   };
 }
