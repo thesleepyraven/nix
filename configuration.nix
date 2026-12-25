@@ -13,6 +13,7 @@ in
     ./hardware-configuration.nix
     ./programs/browser.nix
     ./programs/comma.nix
+    ./programs/editor.nix
     ./programs/flatpak.nix
     ./programs/games.nix
     ./programs/neovim.nix
