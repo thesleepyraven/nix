@@ -14,20 +14,16 @@
 
   fonts.enableDefaultPackages = true;
   fonts.fontDir.enable = true;
-  fonts.packages =
-    with pkgs;
-    [
-      noto-fonts
-      noto-fonts-cjk-sans
-      noto-fonts-cjk-serif
-      noto-fonts-color-emoji
-      noto-fonts-emoji-blob-bin
-      noto-fonts-monochrome-emoji
-    ]
-    ++ builtins.filter lib.attrsets.isDerivation (builtins.attrValues pkgs.nerd-fonts);
+  fonts.packages = with pkgs; [
+    noto-fonts
+    noto-fonts-cjk-sans
+    noto-fonts-cjk-serif
+    noto-fonts-color-emoji
+    noto-fonts-emoji-blob-bin
+    noto-fonts-monochrome-emoji
+  ];
 
   environment.systemPackages = with pkgs; [
-    fvm
     gh
     mpv
     onlyoffice-desktopeditors
