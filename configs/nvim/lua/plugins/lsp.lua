@@ -79,8 +79,6 @@ return {
 		vim.keymap.set("n", "K", vim.lsp.buf.hover, { desc = "Show Info" })
 		vim.keymap.set("n", "gd", vim.lsp.buf.definition, { desc = "Goto Definition" })
 		vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, { desc = "Code Actions" })
-		vim.lsp.config("pylsp",
-			{ settings = { pylsp = { plugins = { isort = { enabled = false }, pycodestyle = { ignore = { "E401", "E402" }, }, }, }, }, })
 		vim.lsp.config("nil", { cmd = { "nil" }, filetypes = { "nix" }, })
 		vim.lsp.enable("nil")
 	end,
