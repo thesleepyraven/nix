@@ -4,7 +4,6 @@
     enable = true;
     binfmt = true;
   };
-  programs.direnv.enable = true;
   programs.git = {
     enable = true;
     lfs.enable = true;
@@ -23,11 +22,16 @@
     noto-fonts-monochrome-emoji
   ];
 
+  virtualisation.podman = {
+    enable = true;
+    dockerCompat = true;
+  };
+
   environment.systemPackages = with pkgs; [
+    distrobox
     gh
     mpv
     onlyoffice-desktopeditors
-    quickemu
     sbctl
     unzip
     wget
