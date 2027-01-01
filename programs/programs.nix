@@ -28,6 +28,7 @@
   };
 
   environment.systemPackages = with pkgs; [
+    android-studio
     distrobox
     gh
     mpv
